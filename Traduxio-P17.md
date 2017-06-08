@@ -19,7 +19,12 @@ Pour connaître les besoins de l'utilisateur, nous avons pris un rendez-vous ave
 
 Après la vidéo conférence avec Monsieur JEANMAIRE, nous avons décidé de nous concentrer sur le cas d'usage [Enseignant/Elève](https://github.com/Hypertopic/TraduXio/issues/114). Un enseignant souhaite utiliser le site TraduXio pour faciliter l'assimilation des langues en proposant les traductions à ses élèves. Ils font les traductions individuellement ou collectivement et ils peuvent partager ses versions avec les autres en respectant les droits de l'oeuvre original et de l'auteur. 
 
-## KANBAN(Priorisation des spécifications)
+## Priorisation des spécifications
+
+Pour bien continuer notre projet, nous avons listé et classifié les fonctionnalités à développer dans l'espace KANBAN [KANBAN-TraduXio-IF05-P17](https://github.com/Hypertopic/TraduXio/projects/1). Pour nous, les fonctionnalités pour créer un compte, se connecter dans son compte et partager ou reserver ses oeuvres sont les trois plus importantes pour l'instant.  Quand un professeur ou un étudiant a un compte personnel, il/elle pourra posséder une espace particulière où stocke son historique des traductions et ses propres oeuvres. Et de plus, c'est lui qui décide de rendre une oeuvre publique ou pas, de partager une oeuvre avec autres participants ou pas. 
+
+![etoile](http://www2.mes-coloriages-preferes.biz/colorino/Images/Large/Nature-Etoile-689882.png)
+
 ## Scénarios "Gestion des droits"
 ## Maquettes
 ## Réalisation 
