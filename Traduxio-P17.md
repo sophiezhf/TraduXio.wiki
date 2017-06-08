@@ -21,11 +21,19 @@ Après la vidéo conférence avec Monsieur JEANMAIRE, nous avons décidé de nou
 
 ## Priorisation des spécifications
 
-Pour bien continuer notre projet, nous avons listé et classifié les fonctionnalités à développer dans l'espace KANBAN [KANBAN-TraduXio-IF05-P17](https://github.com/Hypertopic/TraduXio/projects/1). Pour nous, les fonctionnalités pour créer un compte, se connecter dans son compte et partager ou reserver ses oeuvres sont les trois plus importantes pour l'instant.  Quand un professeur ou un étudiant a un compte personnel, il/elle pourra posséder une espace particulière où stocke son historique des traductions et ses propres oeuvres. Et de plus, c'est lui qui décide de rendre une oeuvre publique ou pas, de partager une oeuvre avec autres participants ou pas. 
-
-![etoile](http://www2.mes-coloriages-preferes.biz/colorino/Images/Large/Nature-Etoile-689882.png)
+Pour bien continuer notre projet, nous avons listé et classifié les fonctionnalités à développer dans l'espace KANBAN [KANBAN-TraduXio-IF05-P17](https://github.com/Hypertopic/TraduXio/projects/1). Pour nous, les fonctionnalités pour créer un compte, se connecter dans son compte et partager ou reserver ses oeuvres sont les trois plus importantes pour l'instant.  Quand un professeur ou un étudiant a un compte personnel, il/elle pourra posséder une espace particulière où stocke son historique des traductions et ses propres oeuvres. Et de plus, c'est lui qui décide de rendre une oeuvre publique ou pas et de partager une oeuvre avec autres participants ou pas. 
 
 ## Scénarios "Gestion des droits"
+
+Après la priorisation des spécifications, nous avons commencé par écrire les scénarios dans le dossier "Features". Nous avons écrit les scénarios au format "étant donnée ... quand ... alors ...". Il y a quatre scénarios:
+
+* [Authentification](https://github.com/Hypertopic/TraduXio/blob/master/features/authentification.feature)
+* [Inscription](https://github.com/Hypertopic/TraduXio/blob/master/features/inscription.feature)
+* [Créer une version](https://github.com/Hypertopic/TraduXio/blob/master/features/creerUneVersion.feature)
+* [Partager une version](https://github.com/Hypertopic/TraduXio/blob/master/features/partagerUneVersion.feature)
+
+Grâce au Cucumber et Cabybara, nous avons testé ces scénarios et ajouté les opérations nécessaires pour compléter les processus en utilisant la grammaire de Ruby. 
+
 ## Maquettes
 ## Réalisation 
 ## Conclusion
