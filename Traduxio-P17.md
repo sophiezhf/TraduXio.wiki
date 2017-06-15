@@ -36,6 +36,19 @@ Grâce au Cucumber et Cabybara, nous avons testé ces scénarios et ajouté les 
 
 ## Maquettes
 
+* [Éditer les droits d'accès d'une version traduite](https://utt.mybalsamiq.com/projects/traduxio/prototype/%C3%89diter%20les%20droits%20dacc%C3%A8s%20dune%20version%20traduite?key=69dcad190cf701ff62f74a6361953b40483d957e)
+
+Pour une traduction personnel, il y a 3 droits d'accès possibles à partir d'une liste déroulante en bas à droite : Public (ouvert à tous), Privé (ouvert qu'à soi) et Partagé (ouvert à ceux qui disposent d'un droit d'accès donné manuellement). Par défaut : Privé
+
+* [Partager une version traduite (autocomplétion)](https://utt.mybalsamiq.com/projects/traduxio/prototype/Partager%20une%20version%20traduite%20%28autocompl%C3%A9tion%29?key=69dcad190cf701ff62f74a6361953b40483d957e)
+
+Si on choisit Partagé dans la liste déroulante, une pop-up s'ouvre pour rentrer le nom ou l'adresse mail des personnes avec qui on souhaite partager une version. Ce partage donne un droit d'accès à la version traduite (lecture et écriture).
+
+* [Rendre public une version originale libre de droits](https://utt.mybalsamiq.com/projects/traduxio/prototype/Alerte%20-%20Rendre%20public%20une%20version%20originale?key=69dcad190cf701ff62f74a6361953b40483d957e)
+
+our rendre une version originale libre de droits publique, il suffit de cliquer sur la liste déroulante en bas à droite et choisir Public. Toutefois attention, une pop-up s'ouvre pour prévenir que cette action est irréversible. En effet, une version originale publique ne peut pas être repassée en privé pour éviter tout problème avec d'éventuelles versions traduites créées entre temps.
 
 ## Réalisation 
+
+Après la conception 
 ## Conclusion
