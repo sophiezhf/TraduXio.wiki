@@ -50,5 +50,8 @@ our rendre une version originale libre de droits publique, il suffit de cliquer 
 
 ## Réalisation 
 
-Après la conception 
+Après la conception, la modélisation de la nouvelle fonctionnalité "Gérer des droits pour l'auteur", nous avons commencé le développement sur le plateforme CouchDB. Il faut un bouton sur le page d'accueil pour se connecter avec son compte et il faut aussi enregistrer les informations des utilisateur dans la base de données pour faciliter de gérer ses droits. Mais par manque de temps et parce qu'il y avait un développeur indépendant, M.EYRAUD, donc nous n'avons pas besoin de la développer nous même. Pendant la soutenance, grâce à la présence de M.EYRAUD, nous pouvons lui présenter notre décision pour une nouvelle fonctionnalité à venir qui a déjà validée par M.Bénel. 
+
 ## Conclusion
+
+Dans le cadre de l'uv IF05, nous avons participé dans le projet TraduXio pour l'identification du problème, la proposition de nouvelle fonctionnalité, la conception, la modélisation et l'automatisation des tests. Nous avons mené ces procédures selon la planification, et nous avons reçu les feedbacks de notre client (M.Jeanmaire pour l'instant). Nous avons bien approfondi les connaissances de qualité de logiciel. 
